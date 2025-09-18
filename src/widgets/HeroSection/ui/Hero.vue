@@ -1,21 +1,10 @@
+<script setup lang="ts">
+import cls from "../styles/Hero.module.scss";
+</script>
+
 <template>
-  <section id="hero" class="hero">
-    <h2>Мы помогаем вашему бизнесу расти</h2>
-    <p>Современные IT-решения для вашего успеха 🚀</p>
+  <section id="hero" :class="cls.hero">
+    <h2>Оформление виз без хлопот</h2>
+    <p>Профессиональная помощь в получении виз любой сложности ✈️</p>
   </section>
 </template>
-
-<style scoped>
-.hero {
-  padding: 4rem 2rem;
-  text-align: center;
-}
-.hero h2 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-}
-.hero p {
-  font-size: 1.2rem;
-  opacity: 0.8;
-}
-</style>
